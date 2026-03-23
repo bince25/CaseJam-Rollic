@@ -1,0 +1,358 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16710485b395fbc4196fc8dff0e71315, type: 3}
+  m_Name: Level_006
+  m_EditorClassIdentifier: 
+  gridWidth: 5
+  gridHeight: 5
+  cells:
+  - gridPosition: {x: 0, y: 0}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 1, y: 0}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 2, y: 0}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 3, y: 0}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 4, y: 0}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 0, y: 1}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 1, y: 1}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 2, y: 1}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 5
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 3, y: 1}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 5
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 4, y: 1}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 1
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 0, y: 2}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 1, y: 2}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 1
+    tunnelData:
+      cell: {x: 1, y: 2}
+      direction: 3
+      passengers: 000000000000000000000000
+      capacity: 3
+  - gridPosition: {x: 2, y: 2}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 3, y: 2}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 5
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 4, y: 2}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 1
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 0, y: 3}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 1, y: 3}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 4
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 2, y: 3}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 4
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 3, y: 3}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 4
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 4, y: 3}
+    isActive: 1
+    hasPassenger: 1
+    passenger:
+      color: 1
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 0, y: 4}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 1, y: 4}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 2, y: 4}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 3, y: 4}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  - gridPosition: {x: 4, y: 4}
+    isActive: 1
+    hasPassenger: 0
+    passenger:
+      color: 0
+      variant: 0
+    isHiddenPassenger: 0
+    isTunnel: 0
+    tunnelData:
+      cell: {x: 0, y: 0}
+      direction: 0
+      passengers: 
+      capacity: 1
+  busQueue:
+  - color: 1
+    capacity: 3
+    orderIndex: 0
+  - color: 0
+    capacity: 3
+    orderIndex: 1
+  - color: 4
+    capacity: 3
+    orderIndex: 2
+  - color: 5
+    capacity: 3
+    orderIndex: 3
+  levelIndex: 6
+  useTimeLimit: 1
+  timeLimit: 35
